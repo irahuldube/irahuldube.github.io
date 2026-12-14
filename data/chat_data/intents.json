@@ -38,7 +38,7 @@
       "id": "experience",
       "patterns": ["experience", "work history", "jobs", "where has he worked", "employment", "companies", "career"],
       "responses": [
-        "Rahul worked at Konstant Infosolutions Pvt. Ltd. (Jan 2022 – Sep 2026) as a Backend Developer, building scalable APIs across 10+ client projects. Before that he was a Junior Frontend Developer at SeekAce Solutions (Jun 2021 – Jan 2022).",
+        "Rahul worked at Konstant Infosolutions Pvt. Ltd. (Jan 2022 – Sep 2026) as a Backend Developer, building scalable APIs across 10+ client projects. Before that he was a Junior Frontend Developer at SeekAce Solutions (Jul 2021 – Dec 2021).",
         "He has 5+ years of experience. Most recently at Konstant Infosolutions (Jan 2022 – Sep 2026), building REST APIs, payment integrations (Stripe/UPI), and deploying on Linux/Nginx. Previously at SeekAce Solutions doing frontend work."
       ]
     },
