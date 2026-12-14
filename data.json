@@ -7,7 +7,7 @@
     "name": "Rahul Dubey",
     "title": "Backend Developer",
     "stack": ["Node.js", "NestJS", "ExpressJS", "MongoDB", "MySQL"],
-    "experience": "4.8 Years",
+    "experience": "5+ Years",
     "location": "Ajmer, Rajasthan, India",
     "phone": "+91 7014615922",
     "email": "dubeyrahul890@gmail.com",
@@ -19,11 +19,11 @@
       "$ whoami",
       "rahul_dubey — backend_developer",
       "$ cat status.txt",
-      "4.8+ yrs building REST APIs @ scale | Node.js · NestJS · ExpressJS",
+      "5+ yrs building REST APIs @ scale | Node.js · NestJS · ExpressJS",
       "$ ./run --mode=production"
     ]
   },
-  "summary": "Backend Developer with 4.8 years of experience (Konstant Infosolutions) building scalable RESTful APIs and full-stack web applications using Node.js, NestJS, and ExpressJS. Hands-on expertise across the full project lifecycle — from architecture and API design to deployment on Linux servers with Nginx. Delivered 10+ production projects across ride-hailing, e-commerce, on-demand services, healthcare, and SaaS domains. Experienced with payment gateway integrations (Stripe, UPI), NoSQL/SQL databases, and TypeORM/Sequelize ORMs.",
+  "summary": "Backend Developer with 5+ years of experience (Konstant Infosolutions, SeekAce Solutions) building scalable RESTful APIs and full-stack web applications using Node.js, NestJS, and ExpressJS. Hands-on expertise across the full project lifecycle — from architecture and API design to deployment on Linux servers with Nginx. Delivered 10+ production projects across ride-hailing, e-commerce, on-demand services, healthcare, and SaaS domains. Experienced with payment gateway integrations (Stripe, UPI), NoSQL/SQL databases, and TypeORM/Sequelize ORMs.",
   "skills": [
     {
       "category": "languages",
@@ -111,6 +111,43 @@
     }
   ],
   "projects": [
+    {
+      "name": "HelpingHob — City Super App",
+      "visible": true,
+      "description": "Hyperlocal super app for Kishangarh that brings 25+ city services into one place: cabs, food, grocery, healthcare, education, home repairs and more. Currently in the app development phase.",
+      "url": "https://helpinghob.in/",
+      "playstore": "",
+      "appstore": "",
+      "image": "img/projects/helpinghob.webp",
+      "ext": "app",
+      "stack": ["NestJS", "TypeScript", "MongoDB", "Redis", "Socket.io", "Razorpay", "Firebase", "React Native"],
+      "points": [
+        "Built the NestJS + MongoDB backend: one API serving the customer app, partner app, and the admin, education, healthcare and seller panels.",
+        "Implemented JWT auth, Razorpay payments, real-time updates with Socket.io and Redis, scheduled jobs, and Firebase push notifications.",
+        "Developing the customer and partner apps in React Native with AI-assisted coding, backed by 1 year of prior React Native experience."
+      ]
+    },
+    {
+      "name": "Android TV — Custom UI, Live TV & IR Remote",
+      "visible": true,
+      "description": "AI-assisted Android TV project: a redesigned home screen, a set-top-box style Live TV app that streams 300+ channels (including HD) over the internet, and a phone app that works as the TV remote.",
+      "url": "",
+      "playstore": "",
+      "appstore": "",
+      "image": "img/projects/android-tv.webp",
+      "gallery": [
+        "img/projects/android-tv-live.webp",
+        "img/projects/android-tv-home.webp",
+        "img/projects/android-tv-launcher.webp"
+      ],
+      "ext": "tv",
+      "stack": ["Android", "Java", "Media3 ExoPlayer", "HLS", "IR Blaster", "AI-Assisted"],
+      "points": [
+        "Customized the TV home screen on top of the open-source CleanYourTV launcher, with my own app dock and input controls.",
+        "Built a Live TV app with categories, channel numbers, live preview and full-screen playback; it plays publicly listed streams and hides channels that stop responding.",
+        "Built an IR blaster remote app that controls the TV from a phone, using the IR codes of the TV's original remote."
+      ]
+    },
     {
       "name": "On-Demand Service Platform",
       "visible": true,

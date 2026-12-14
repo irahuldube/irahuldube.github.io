@@ -55,7 +55,9 @@ const PROJECT_EXT_LABEL = {
   api: "API",
   saas: "SAAS",
   iot: "IOT",
-  ai: "AI"
+  ai: "AI",
+  app: "APP",
+  tv: "ANDROID TV"
 };
 
 async function loadData() {
@@ -229,6 +231,8 @@ const PROJECT_EXT_COLOR = {
   saas: { color: '#e3a53c', bg: 'rgba(227,165,60,.12)'  },
   iot:  { color: '#f0796f', bg: 'rgba(240,121,111,.12)' },
   ai:   { color: '#a78bfa', bg: 'rgba(167,139,250,.12)' },
+  app:  { color: '#3b82f6', bg: 'rgba(59,130,246,.12)'  },
+  tv:   { color: '#10b981', bg: 'rgba(16,185,129,.12)'  },
 };
 
 function renderProjects(projects) {
@@ -259,8 +263,12 @@ function renderProjects(projects) {
     if (p.playstore) links.push(`<a class="pcard-link pcard-link-play"  href="${p.playstore}" target="_blank" rel="noopener">${PLAY_ICON} Play Store</a>`);
     if (p.appstore)  links.push(`<a class="pcard-link pcard-link-apple" href="${p.appstore}"  target="_blank" rel="noopener">${APPLE_ICON} App Store</a>`);
 
+    // projects with a `gallery` get a button that opens their photos in the popup
+    const hasGallery = Array.isArray(p.gallery) && p.gallery.length > 0;
+    if (hasGallery) links.push(`<button type="button" class="pcard-link pcard-link-web pcard-link-gallery">📷 View Photos</button>`);
+
     const cardUrl = p.url || p.playstore || p.appstore || '';
-    const cardClickAttr = cardUrl ? `data-url="${cardUrl}" style="cursor:pointer;"` : '';
+    const cardClickAttr = cardUrl ? `data-url="${cardUrl}" style="cursor:pointer;"` : hasGallery ? 'style="cursor:pointer;"' : '';
 
     return `
     <div class="pcard" role="group" aria-label="Project ${i+1} of ${visible.length}: ${escapeHtml(p.name)}" ${cardClickAttr}>
@@ -313,12 +321,18 @@ function renderProjects(projects) {
   nextBtn.addEventListener('click', () => goTo(current + 1));
   dots.forEach(d => d.addEventListener('click', () => goTo(+d.dataset.index)));
 
-  // card click → open project URL
-  cards.forEach(card => {
+  // card click → open project URL, or the photo gallery when there is no URL
+  cards.forEach((card, i) => {
     const url = card.dataset.url;
-    if (!url) return;
+    const { gallery, name } = visible[i];
+    const hasGallery = Array.isArray(gallery) && gallery.length > 0;
+    if (!url && !hasGallery) return;
     card.addEventListener('click', (e) => {
       if (e.target.closest('a')) return;
+      if (hasGallery && (!url || e.target.closest('.pcard-link-gallery'))) {
+        openCertModal(gallery, name);
+        return;
+      }
       window.open(url, '_blank', 'noopener,noreferrer');
     });
   });
@@ -348,14 +362,23 @@ function renderProjects(projects) {
 }
 
 
-/* ---------------- CERTIFICATE MODAL ---------------- */
+/* ---------------- CERTIFICATE / PHOTO MODAL ---------------- */
+// src: one image path, or an array of paths shown one below the other
 function openCertModal(src, title) {
   const modal = document.getElementById('certModal');
-  const img   = document.getElementById('certModalImg');
+  const body  = document.getElementById('certModalBody');
   const ttl   = document.getElementById('certModalTitle');
-  img.src = src;
-  img.alt = title;
+  const images = [].concat(src);
+  body.replaceChildren(...images.map((path, i) => {
+    const img = document.createElement('img');
+    img.className = 'cert-modal-img';
+    img.src = path;
+    img.alt = images.length > 1 ? `${title} — photo ${i + 1} of ${images.length}` : title;
+    return img;
+  }));
+  body.scrollTop = 0;
   ttl.textContent = title;
+  modal.setAttribute('aria-label', title);
   modal.classList.add('open');
   modal.setAttribute('aria-hidden', 'false');
   document.body.classList.add('no-scroll');

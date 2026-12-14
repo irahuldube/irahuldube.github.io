@@ -1118,6 +1118,7 @@ img{ max-width:100%; display:block; }
   transition:.15s ease;
   text-decoration:none;
 }
+.pcard-link-gallery{ cursor:pointer; }
 .pcard-link-web{
   color:var(--primary);
   border-color:var(--primary-border);
@@ -1926,11 +1927,14 @@ a.project-name.record-link{
   overflow-y: auto;
   padding: 24px;
   display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
   /* flex-start, not center: centering pushes the top of tall (portrait) documents out of scroll reach */
-  align-items: flex-start;
-  justify-content: center;
+  justify-content: flex-start;
 }
 .cert-modal-img {
+  flex-shrink: 0;
   width: 100%;
   height: auto;
   border-radius: var(--radius);

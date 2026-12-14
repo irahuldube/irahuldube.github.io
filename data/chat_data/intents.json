@@ -54,8 +54,8 @@
       "id": "projects",
       "patterns": ["projects", "what has he built", "portfolio", "work examples", "project list", "what projects"],
       "responses": [
-        "Rahul has built 7+ featured projects including:\n• On-Demand Service Platform (Node.js, Stripe)\n• E-Commerce Platform (UPI/Stripe, MongoDB)\n• Tour & Travel App (Gemini AI recommendations)\n• Doctor/Patient Appointment App\n• Samsung QR Activity Tracker\n• SRS RAG Assistant (LangChain, Pinecone)\n\nCheck the Projects section on this page for full details!",
-        "Some notable projects: a multi-service on-demand platform, an e-commerce SaaS with subscription billing, a Samsung QR engagement tracker, and an AI-powered RAG assistant for SRS documents. Scroll to the Projects section to explore them all!"
+        "Rahul has built 9+ featured projects including:\n• HelpingHob — city super app, in development (NestJS, MongoDB, React Native)\n• Android TV custom UI, Live TV and IR remote apps (Java, AI-assisted)\n• On-Demand Service Platform (Node.js, Stripe)\n• E-Commerce Platform (UPI/Stripe, MongoDB)\n• Tour & Travel App (Gemini AI recommendations)\n• Doctor/Patient Appointment App\n• Samsung QR Activity Tracker\n• SRS RAG Assistant (LangChain, Pinecone)\n\nCheck the Projects section on this page for full details!",
+        "Some notable projects: HelpingHob (a city super app now in development), a custom Android TV UI with Live TV and IR remote apps, a multi-service on-demand platform, an e-commerce SaaS with subscription billing, a Samsung QR engagement tracker, and an AI-powered RAG assistant for SRS documents. Scroll to the Projects section to explore them all!"
       ]
     },
     {
