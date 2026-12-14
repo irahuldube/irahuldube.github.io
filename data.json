@@ -82,15 +82,17 @@
       "company": "Konstant Infosolutions Pvt. Ltd.",
       "url": "https://www.konstantinfo.com",
       "location": "Jaipur, Rajasthan · IT Services & Product Development",
-      "duration": "Jan 2022 — Present",
-      "current": true,
+      "duration": "Jan 2022 — Sep 2026",
+      "current": false,
+      "certificate": "data/Konstant-experience-letter.jpg",
+      "certificateLabel": "Experience Letter",
       "points": [
-        "Design and develop scalable RESTful APIs using Node.js and ExpressJS, enabling seamless communication between frontend and backend across 10+ client projects.",
-        "Integrate diverse third-party APIs (maps, SMS, notifications, social auth) into production applications, reducing client integration time by standardizing reusable modules.",
-        "Implement secure payment processing workflows using Stripe and UPI, handling end-to-end transaction lifecycles including webhooks, refunds, and subscription billing.",
-        "Work across full-stack environments (Node.js, MySQL, MongoDB, HTML/CSS/Bootstrap/jQuery) on both Windows and Linux servers, deploying applications behind Nginx.",
-        "Manage database design and optimization across MongoDB and MySQL, applying TypeORM and Sequelize for clean data access layers.",
-        "Deliver SaaS, on-demand service, e-commerce, healthcare, and ride-sharing platforms — collaborating directly with clients to translate requirements into production-ready features."
+        "Designed and developed scalable RESTful APIs using Node.js and ExpressJS, enabling seamless communication between frontend and backend across 10+ client projects.",
+        "Integrated diverse third-party APIs (maps, SMS, notifications, social auth) into production applications, reducing client integration time by standardizing reusable modules.",
+        "Implemented secure payment processing workflows using Stripe and UPI, handling end-to-end transaction lifecycles including webhooks, refunds, and subscription billing.",
+        "Worked across full-stack environments (Node.js, MySQL, MongoDB, HTML/CSS/Bootstrap/jQuery) on both Windows and Linux servers, deploying applications behind Nginx.",
+        "Managed database design and optimization across MongoDB and MySQL, applying TypeORM and Sequelize for clean data access layers.",
+        "Delivered SaaS, on-demand service, e-commerce, healthcare, and ride-sharing platforms — collaborating directly with clients to translate requirements into production-ready features."
       ]
     },
     {
@@ -116,7 +118,7 @@
       "url": "https://knockknockpros.com",
       "playstore": "",
       "appstore": "",
-      "image": "img/ondemand.png",
+      "image": "img/projects/knockknockpros.webp",
       "ext": "api",
       "stack": ["Node.js", "ExpressJS", "MongoDB", "Stripe"],
       "points": [
@@ -132,7 +134,7 @@
       "url": "https://www.maison-regalia.com",
       "playstore": "",
       "appstore": "",
-      "image": "https://images.unsplash.com/photo-1557821552-17105176677c?w=500&h=300&fit=crop",
+      "image": "img/projects/maison-regalia.webp",
       "ext": "api",
       "stack": ["Node.js", "ExpressJS", "MongoDB", "Ajax", "Axios", "UPI"],
       "points": [
@@ -148,7 +150,7 @@
       "url": "https://yogous.com",
       "playstore": "",
       "appstore": "",
-      "image": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=500&h=300&fit=crop",
+      "image": "img/projects/yogous.webp",
       "ext": "api",
       "stack": ["Node.js", "ExpressJS", "MongoDB", "Stripe"],
       "points": [
@@ -164,7 +166,7 @@
       "url": "https://www.attain-pt.com",
       "playstore": "",
       "appstore": "",
-      "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=500&h=300&fit=crop",
+      "image": "img/projects/attain-pt.webp",
       "ext": "api",
       "stack": ["Node.js", "ExpressJS", "MongoDB"],
       "points": [
@@ -194,7 +196,7 @@
       "url": "https://www.matchcreatorz.com",
       "playstore": "",
       "appstore": "",
-      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=300&fit=crop",
+      "image": "img/projects/matchcreatorz.webp",
       "ext": "api",
       "stack": ["Node.js", "ExpressJS", "MongoDB"],
       "points": [
@@ -209,7 +211,7 @@
       "url": "https://aiusecase.galaxyaiagent.com",
       "playstore": "",
       "appstore": "",
-      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=500&h=300&fit=crop",
+      "image": "img/projects/galaxyaiagent.webp",
       "ext": "iot",
       "stack": ["Node.js", "ExpressJS", "SQL", "SQLite"],
       "points": [

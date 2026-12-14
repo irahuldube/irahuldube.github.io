@@ -38,16 +38,16 @@
       "id": "experience",
       "patterns": ["experience", "work history", "jobs", "where has he worked", "employment", "companies", "career"],
       "responses": [
-        "Rahul currently works at Konstant Infosolutions Pvt. Ltd. (Jan 2022 – Present) as a Backend Developer, building scalable APIs across 10+ client projects. Before that he was a Junior Frontend Developer at SeekAce Solutions (Jun 2021 – Jan 2022).",
-        "He has 5+ years of experience. Currently at Konstant Infosolutions building REST APIs, payment integrations (Stripe/UPI), and deploying on Linux/Nginx. Previously at SeekAce Solutions doing frontend work."
+        "Rahul worked at Konstant Infosolutions Pvt. Ltd. (Jan 2022 – Sep 2026) as a Backend Developer, building scalable APIs across 10+ client projects. Before that he was a Junior Frontend Developer at SeekAce Solutions (Jun 2021 – Jan 2022).",
+        "He has 5+ years of experience. Most recently at Konstant Infosolutions (Jan 2022 – Sep 2026), building REST APIs, payment integrations (Stripe/UPI), and deploying on Linux/Nginx. Previously at SeekAce Solutions doing frontend work."
       ]
     },
     {
       "id": "current_job",
       "patterns": ["current job", "current company", "where does he work", "konstant", "current role"],
       "responses": [
-        "Rahul is currently a Backend Developer at Konstant Infosolutions Pvt. Ltd. in Jaipur. He's been there since January 2022, working on scalable APIs, payment integrations, and full-stack delivery across multiple domains.",
-        "He's at Konstant Infosolutions — an IT services company in Jaipur — building Node.js/NestJS APIs, integrating Stripe/UPI payments, and managing deployments on Linux + Nginx."
+        "Rahul's most recent role was Backend Developer at Konstant Infosolutions Pvt. Ltd. in Jaipur, from January 2022 to September 2026, working on scalable APIs, payment integrations, and full-stack delivery across multiple domains. He's now open to new backend or full-stack opportunities.",
+        "He was at Konstant Infosolutions — an IT services company in Jaipur — from Jan 2022 to Sep 2026, building Node.js/NestJS APIs, integrating Stripe/UPI payments, and managing deployments on Linux + Nginx. His experience letter is on the Experience section."
       ]
     },
     {

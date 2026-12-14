@@ -186,14 +186,18 @@ function renderSkills(skills) {
 /* ---------------- EXPERIENCE ---------------- */
 function renderExperience(experience) {
   const wrap = document.getElementById('experienceList');
-  wrap.innerHTML = experience.map(job => `
+  wrap.innerHTML = experience.map(job => {
+    // certificateLabel lets an entry show e.g. an experience letter instead of an internship certificate
+    const certTitle = job.certificateLabel || 'Internship Certificate';
+    const certBadge = job.certificateLabel ? `📄 View ${escapeHtml(job.certificateLabel)}` : '🎓 View Certificate';
+    return `
     <div class="timeline-item ${job.current ? 'current' : ''}">
       <span class="timeline-dot"></span>
-      <div class="timeline-card ${job.certificate ? 'has-cert' : ''}" ${job.certificate ? `data-cert="${job.certificate}" data-cert-title="${escapeHtml(job.company)} — Internship Certificate"` : ''}>
+      <div class="timeline-card ${job.certificate ? 'has-cert' : ''}" ${job.certificate ? `data-cert="${job.certificate}" data-cert-title="${escapeHtml(job.company)} — ${escapeHtml(certTitle)}"` : ''}>
         <div class="timeline-header">
           <span class="timeline-role">${escapeHtml(job.role)}</span>
           ${job.current ? '<span class="timeline-badge">● current</span>' : ''}
-          ${job.certificate ? '<span class="timeline-cert-badge">🎓 View Certificate</span>' : ''}
+          ${job.certificate ? `<span class="timeline-cert-badge">${certBadge}</span>` : ''}
         </div>
         <div class="timeline-company">
           ${job.url
@@ -206,7 +210,8 @@ function renderExperience(experience) {
         </ul>
       </div>
     </div>
-  `).join('');
+  `;
+  }).join('');
 
   // wire up certificate click
   wrap.querySelectorAll('.timeline-card.has-cert').forEach(card => {
